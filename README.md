@@ -1,4 +1,4 @@
-odoPro - Modern Task Manager
+TodoPro - Modern Task Manager
 
 A beautiful and responsive Todo App built with HTML, CSS, and JavaScript.
 
